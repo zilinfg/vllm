@@ -136,7 +136,7 @@ class AttentionBackend(ABC):
     @classmethod
     def customize_spec(cls, spec: "AttentionSpec") -> "AttentionSpec":
         """Adjust the layer's KV cache spec for this backend's kernels. Used when the
-        kernels want KV packed in a specfic way.
+        kernels want KV packed in a specific way.
 
         NOTE: temporary compatibility API. Today the Attention layer builds the spec
         from the model config and the backend only gets to adjust it post-hoc; the end
